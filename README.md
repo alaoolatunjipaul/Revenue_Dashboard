@@ -1,1 +1,3 @@
-# Revenue_Dashboard
+## Dashboard Preview
+
+![Excel Dashboard](dashboard-preview.png)
